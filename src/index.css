@@ -1,0 +1,10 @@
+@import "tailwindcss";
+#tasklist::-webkit-scrollbar {
+    display: none  ;
+}
+#tasklistnumbers::-webkit-scrollbar {
+    display: none  ;
+}
+#Alltask::-webkit-scrollbar{
+    display: none;
+}
